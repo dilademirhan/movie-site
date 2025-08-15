@@ -1,0 +1,42 @@
+<div style="
+    min-height:100vh;
+    background-image: url('https://i.pinimg.com/736x/53/27/cc/5327ccddb55b27dcdbb0cb652915d7ae.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display:flex; align-items:center; justify-content:center;
+">
+    
+    <div class="contact-card p-5" style="max-width: 480px; width: 100%; background: #1b1a1a; border-radius: 20px; box-shadow: 0 8px 32px 0 rgba(14, 16, 40, 0.18); color: #fff;">
+        <div class="text-center mb-4">
+   
+
+            <i class="bi bi-envelope-at" style="font-size:2.5rem; color:#40a9ff;"></i>
+            <h2 class="mb-2" style="color:#f6f6f6;">Contact Us</h2>
+            <p style="color:#bfc9d9;">If you have any questions, feedback, or suggestions, feel free to contact us using the form below.</p>
+        </div>
+        <form asp-action="SendMessage" method="post">
+            <div class="mb-3">
+                <label for="name" class="form-label">Your Name</label>
+                <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Your Email</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="mb-3">
+                <label for="message" class="form-label">Your Message</label>
+                <textarea class="form-control" id="message" name="message" rows="4" placeholder="Enter your message" required></textarea>
+            </div>
+            <div class="d-grid">
+                <button type="submit" class="btn btn-primary btn-block" style="border-radius: 12px;">Send Message</button>
+            </div>
+        </form>
+        @if (ViewBag.Message != null)
+        {
+            <div class="alert alert-success mt-3">
+                @ViewBag.Message
+            </div>
+        }
+    </div>
+</div>

@@ -1,0 +1,12 @@
+@model Movie_Site.Models.Movie
+
+<div class="container mt-5 d-flex justify-content-center">
+    <div style="max-width: 800px; width: 100%;">
+        <h1 class="text-center">@Model.Title</h1>
+        <img src="@Model.ImageUrl" class="img-fluid mb-4" style="max-height: 500px; display: block; margin-left: auto; margin-right: auto;" alt="@Model.Title" />
+        <p class="text-center"><strong>Genre:</strong> @Model.Genre</p>
+        <p class="text-center"><strong>Year:</strong> @Model.Year</p>
+        <p class="text-center"><strong>Description:</strong> @Model.Description</p>
+        <a class="btn btn-primary mt-3 d-block mx-auto" href="/Movie" style="max-width: 200px;">Back to All Movies</a>
+    </div>
+</div>

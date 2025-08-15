@@ -1,0 +1,72 @@
+@{
+    ViewData["Title"] = "Frequently Asked Questions";
+}
+<style>
+   body {
+    background-color: #090909 !important;
+}
+</style>
+<div style="min-height:100vh; background-color:#090909;">
+<div class="container py-5">
+   <h2 class="mb-4 text-center faq-title-white">
+  <i class="bi bi-film"></i> Frequently Asked Questions
+</h2>
+    <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center">
+                    <div class="mb-3">
+                        <i class="bi bi-send text-primary" style="font-size:2rem;"></i>
+                    </div>
+                    <h5 class="card-title">Suggest a Movie</h5>
+                    <p class="card-text">You can recommend a movie by clicking the button below.</p>
+                    <a class="btn btn-outline-primary mt-2" asp-controller="Suggestion" asp-action="Index">Go to Suggestion Page</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center">
+                    <div class="mb-3">
+                        <i class="bi bi-pencil-square text-warning" style="font-size:2rem;"></i>
+                    </div>
+                    <h5 class="card-title">Edit Suggestions</h5>
+                    <p class="card-text">Currently, suggestions cannot be edited. You can delete and create a new one instead.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center">
+                    <div class="mb-3">
+                        <i class="bi bi-calendar-week text-success" style="font-size:2rem;"></i>
+                    </div>
+                    <h5 class="card-title">New Movie Frequency</h5>
+                    <p class="card-text">New movies are added weekly based on suggestions and new releases.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center">
+                    <div class="mb-3">
+                        <i class="bi bi-film text-info" style="font-size:2rem;"></i>
+                    </div>
+                    <h5 class="card-title">Recommend Series?</h5>
+                    <p class="card-text">For now, only movies are accepted. Series recommendations will be available soon.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body text-center">
+                    <div class="mb-3">
+                        <i class="bi bi-envelope-at text-danger" style="font-size:2rem;"></i>
+                    </div>
+                    <h5 class="card-title">Contact & Feedback</h5>
+                    <p class="card-text">You can contact us via the <a href="/Contact">Contact Page</a> or send an email to support@moviesite.com.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

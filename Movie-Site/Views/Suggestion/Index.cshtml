@@ -1,0 +1,28 @@
+@{
+    Layout = "_Layout";
+}
+
+<div class="suggestion-page-bg"></div>
+
+<div class="suggestion-form-wrapper">
+    <div class="suggestion-form">
+        <h2 class="text-center mb-4">Suggest a Movie 🎬</h2>
+        <form asp-action="SubmitSuggestion" method="post">
+            <div class="mb-3">
+                <label for="movieName" class="form-label">Movie Name</label>
+                <input type="text" class="form-control" id="movieName" name="movieName" placeholder="Enter movie name" required>
+            </div>
+            <div class="mb-3">
+                <label for="genre" class="form-label">Genre</label>
+                <input type="text" class="form-control" id="genre" name="genre" placeholder="Enter movie genre" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Submit Suggestion</button>
+        </form>
+        @if (ViewBag.Message != null)  
+        {
+            <div class="alert alert-success mt-3">
+                @ViewBag.Message
+            </div>
+        }
+    </div>
+</div>
